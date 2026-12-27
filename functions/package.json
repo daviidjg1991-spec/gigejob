@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@types/nodemailer": "^8.0.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "proxy-addr": "^2.0.8",
